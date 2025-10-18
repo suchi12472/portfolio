@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Suchindran D.R — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Suchindran D.R — Full-Stack Developer. Java, Python, HTML, CSS, UI/UX design. Projects: Portfolio, E-commerce, Social Clone." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- <a class="logo" href="#home">Suchindran<span class="dot">.</span></a> -->
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="controls">
+        <button id="theme-toggle" aria-label="Toggle theme" title="Toggle light / dark">🌗</button>
+        <button class="cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Suchindran D.R</span></h1>
+          <p class="lead">Full-Stack Developer passionate about building responsive, user-centric web applications. Strong foundation in Java, Python, UI/UX design and backend integration.</p>
+
+          <ul class="hero-meta">
+            <li>📍 Namakkal, India</li>
+            <li>📧 <a href="mailto:drsuchindran@gmail.com">drsuchindran@gmail.com</a></li>
+            <li>📞 +91 9344182059</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/suchindran-d-r-60a41b269" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn ghost" href="https://leetcode.com/u/Suchindran05/" target="_blank" rel="noopener">LeetCode</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-hidden="false">
+          <div class="card-inner">
+            <h3>Profile Snapshot</h3>
+            <p><strong>Role:</strong> Full-Stack Developer</p>
+            <p><strong>Education:</strong> B.E., Muthayammal Engineering College</p>
+            <p><strong>Languages:</strong> English, Tamil</p>
+            <p class="muted">Enthusiastic fresher with hands-on internship experience in Java and UI/UX projects. Strong collaborative skills and eagerness to learn modern full-stack tooling.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <p class="section-lead">I craft maintainable, user-friendly web experiences using a pragmatic mix of front-end and back-end technologies. I love translating design ideas into performant applications and improving UX through thoughtful UI choices.</p>
+
+      <div class="about-grid">
+        <div>
+          <h3>Core Strengths</h3>
+          <ul>
+            <li>Full-stack development fundamentals (Java backend, REST, DB integration)</li>
+            <li>Responsive front-end using modern HTML/CSS/JS</li>
+            <li>UI/UX design principles to boost engagement</li>
+            <li>Collaboration: communication, teamwork, and time management</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <p><strong>B.E. — Muthayammal Engineering College</strong> (2022–2026) — CGPA: 7.2</p>
+          <p><strong>Kamarajar Higher Secondary School</strong> — 77.5%</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <p class="section-lead">Technologies & tools I use to ship reliable web products.</p>
+
+      <div class="skills-grid" aria-hidden="false">
+        <div class="skill-col">
+          <h4>Languages</h4>
+          <p>Java · Python · SQL · HTML · CSS · JavaScript</p>
+        </div>
+        <div class="skill-col">
+          <h4>Front-End</h4>
+          <p>Responsive layouts · Accessible markup · UI/UX basics</p>
+        </div>
+        <div class="skill-col">
+          <h4>Back-End & DB</h4>
+          <p>REST APIs · Server-side Java · SQL / Databases</p>
+        </div>
+        <div class="skill-col">
+          <h4>Other</h4>
+          <p>Git · MS Office (Word/PowerPoint/Excel) · Distributed Systems basics · Cloud / IoT intro</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <h2>Selected Projects</h2>
+      <p class="section-lead">Three portfolio projects that demonstrate front-end, full-stack, and product thinking.</p>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Personal Portfolio Website</h3>
+            <span class="tag">HTML · CSS · JS</span>
+          </div>
+          <p>Designed and deployed a responsive personal website to showcase projects and skills. Implemented smooth animations, a light/dark toggle, and an accessible contact section for recruiters.</p>
+          <p class="muted">Role: Front-end design, responsive implementation, GitHub Pages deployment</p>
+          <div class="project-links">
+            <a class="btn tiny" href="#projects">Live Demo</a>
+            <a class="btn tiny ghost" href="https://github.com/yourusername/portfolio" target="_blank" rel="noopener">Source</a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-head">
+            <h3>E-Commerce Web Application</h3>
+            <span class="tag">HTML · JS · Node · SQL</span>
+          </div>
+          <p>Built a full-stack shopping platform with product listings, cart, and checkout flows. Implemented auth, backend product APIs and an admin dashboard for inventory control.</p>
+          <p class="muted">Role: Backend logic, DB integration, frontend product pages</p>
+          <div class="project-links">
+            <a class="btn tiny" href="#projects">Preview</a>
+            <a class="btn tiny ghost" href="https://github.com/yourusername/ecommerce" target="_blank" rel="noopener">Source</a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Social Media Clone</h3>
+            <span class="tag">HTML · JS · Firebase/Node</span>
+          </div>
+          <p>Implemented a mini social platform supporting posts, likes, comments and image uploads. Focused on responsive UI, authentication, and clean data flows to enable fast user interactions.</p>
+          <p class="muted">Role: Full-stack implementation, storage & auth integration</p>
+          <div class="project-links">
+            <a class="btn tiny" href="#projects">Preview</a>
+            <a class="btn tiny ghost" href="https://github.com/yourusername/social-clone" target="_blank" rel="noopener">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <h2>Experience & Internships</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h4>Java Programming — EMGlitz Technology</h4>
+          <time>June 2024</time>
+          <p>Internship focused on core Java, application logic and backend fundamentals.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>Full Stack Development — Way2Skills</h4>
+          <time>Jan 2025</time>
+          <p>Worked on full-stack Java project modules and backend integration for a web application.</p>
+        </div>
+        <div class="timeline-item">
+          <h4>UI/UX Design — Edwyana</h4>
+          <time>June 2025</time>
+          <p>Designed a restaurant menu UI applying UX principles to improve navigation and user engagement.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container contact-section">
+      <h2>Contact</h2>
+      <p class="section-lead">I'm open to internship and early-career opportunities. Feel free to reach out — I respond quickly to relevant messages.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h4>Get in touch</h4>
+          <p>Email: <a href="mailto:drsuchindran@gmail.com">drsuchindran@gmail.com</a></p>
+          <p>Phone: +91 9344182059</p>
+          <p>Location: Namakkal, India</p>
+
+          <p class="muted">LinkedIn / LeetCode</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/suchindran-d-r-60a41b269" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://leetcode.com/u/Suchindran05/" target="_blank" rel="noopener">LeetCode</a>
+          </div>
+        </div>
+
+        <form class="contact-form" action="mailto:drsuchindran@gmail.com" method="post" enctype="text/plain">
+          <label>
+            <span>Your name</span>
+            <input type="text" name="name" required placeholder="Your full name" />
+          </label>
+          <label>
+            <span>Your email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="Hi Suchindran — I’d like to talk about..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+          <p class="muted small">This form opens your email client using mailto. To enable server-side messages later, connect a backend or a service like Formspree.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Suchindran D.R — Full-Stack Developer</p>
+      <p class="muted">Crafted with care · Java · Python · HTML/CSS/JS</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
